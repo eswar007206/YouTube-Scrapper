@@ -1,0 +1,57 @@
+================================================
+  YouTube Data Weaver - Mac Setup
+  ONE-CLICK - Just like Windows!
+================================================
+
+
+⚠️  FIRST TIME SETUP (Do this once):
+------------------------------------
+
+1. Open "Terminal" app (search in Spotlight)
+
+2. Copy and paste this command:
+   
+   chmod +x ~/Downloads/youtube-data-weaver-jp/start.command
+
+   (Change the path if you extracted elsewhere)
+
+3. Press Enter
+
+4. Now you can double-click start.command!
+
+
+ALTERNATIVE (if above doesn't work):
+------------------------------------
+
+1. Open Terminal
+2. Type: chmod +x 
+3. Drag the start.command file into Terminal window
+4. Press Enter
+5. Done! Now double-click start.command
+
+
+AFTER SETUP - HOW TO RUN:
+-------------------------
+
+  Just double-click "start.command"
+  
+  Everything happens automatically:
+  [1/4] Checks for Python (installs if needed)
+  [2/4] Creates portable environment
+  [3/4] Installs all dependencies  
+  [4/4] Starts server & opens browser
+
+  URL: http://localhost:8080
+
+
+TO STOP:
+--------
+
+  Press Ctrl+C in the Terminal window
+
+
+================================================
+  Windows: Double-click start.bat
+  Mac:     Double-click start.command
+           (after running chmod command once)
+================================================

@@ -1,0 +1,16 @@
+# Proxy Configuration File
+# One proxy per line in format: protocol://[username:password@]host:port
+#
+# Supported formats:
+# - HTTP:   http://proxy.example.com:8080
+# - HTTPS:  https://proxy.example.com:8080
+# - SOCKS5: socks5://proxy.example.com:1080
+# - With auth: http://user:pass@proxy.example.com:8080
+#
+# Lines starting with # are ignored
+# Empty lines are ignored
+
+# Example proxies (replace with your actual proxies):
+# http://proxy1.example.com:8080
+# http://user:pass@proxy2.example.com:8080
+# socks5://proxy3.example.com:1080
